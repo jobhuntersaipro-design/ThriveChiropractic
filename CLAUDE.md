@@ -10,9 +10,6 @@ Read the following to get the full context of the project:
 - @context/coding-standards.md
 - @context/project-overview.md
 
-
-
-```
 ## Commands
 
 All commands are run from `src-dir/`:
